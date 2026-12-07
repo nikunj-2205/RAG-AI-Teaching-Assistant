@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.env
+
+# Generated project data
+videos/*
+!videos/.gitkeep
+audios/*
+!audios/.gitkeep
+jsons/*
+!jsons/.gitkeep
+embeddings.joblib
+response.txt
+prompt.txt
+
+# Model/cache files
+.cache/
+.cache/*
